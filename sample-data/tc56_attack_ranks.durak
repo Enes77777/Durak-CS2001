@@ -1,0 +1,17 @@
+DURAK-SAVE v1
+throwin=ATTACK_RANKS
+transfer=false
+players=2
+player1=HUMAN|0|Player 1
+player1.hand=7H,7C,9C,KS,QH,10S
+player2=COMPUTER|900|Computer 1
+player2.hand=9H,JH,8S,JC,QS,6C
+trump=6D
+talon=10C,9S,KH,7D,QD,8D,JS,AD,JD,KC,10D,7S,AS,6H,8H,8C,QC,10H,KD,AC,AH,6S,9D,6D
+discard=
+table=
+attacker=1
+defender=2
+limit=6
+passed=
+taking=false
