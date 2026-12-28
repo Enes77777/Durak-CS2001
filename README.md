@@ -2,7 +2,7 @@
 
 Card game for 2–4 players in Java Swing. Attack with cards the defender must beat with a higher card of the same suit or a trump; other players may throw in matching ranks. The last player holding cards is the *durak* (the fool).
 
-**Group:** G__ · **Students:** Enes Baran Demirtaş (250201028, assigned no. 78) · Alibek İzat (250201338, assigned no. 83) · **Selected project:** 83 – Durak
+**Students:** Enes Baran Demirtaş (250201028, assigned no. 78) · Alibek İzat (250201338, assigned no. 83) · **Selected project:** 83 – Durak
 **JDK:** 21 (any JDK 17+) · **GUI:** Swing · **Tests:** JUnit 4.13.2 + Hamcrest Core 1.3 in `lib/` (EPL 1.0 / BSD). No other dependencies.
 
 ## Build and run
